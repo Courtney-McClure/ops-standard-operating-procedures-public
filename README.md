@@ -1,8 +1,12 @@
 <!-- unofficial:start -->
 > [!IMPORTANT]
-> **Unofficial. This is not Courtney Rose's account, site or repository.** This home was made by a friend, Christopher
-> ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Courtney Rose. Courtney Rose has not been asked, and has not agreed to anything here.
-> The real front door is Courtney Rose's own site: **<https://myarchitectera.com/>**. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+> **Unofficial. This is not Courtney Rose's account, site or repository.** A friend, Christopher
+> ([drasticstatic](https://github.com/drasticstatic) on GitHub), made it as a tribute, beside Courtney Rose's own site.
+> **Courtney Rose has not been asked, and has not agreed to anything here.**
+>
+> **The real front door is Courtney Rose's own site: <https://myarchitectera.com/>**
+>
+> One word from Courtney Rose, and this is changed, handed over or gone. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
 <!-- unofficial:end -->
 
 <img src="banner/banner.svg" alt="Courtney-McClure, procedures, the public copy: a road of six numbered stops in plum, lit one at a time." width="100%">
