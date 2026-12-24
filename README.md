@@ -7,7 +7,7 @@
 ![Changed](https://img.shields.io/badge/Changed-2026--12--23-6f1761?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
-Set aside by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub). Nothing here is agreed, and nothing here speaks for Courtney Rose.
+Set up for Courtney Rose by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub). This was done before Courtney Rose was asked: one word from Courtney Rose changes it, hands it over or closes it. Nothing here speaks for Courtney Rose.
 
 A **procedure** says how an approved thing is done, step by step, so a person or their helper can do it without the
 author in the room. This repository holds only the procedures an owner has chosen to show visitors, copied here by a
