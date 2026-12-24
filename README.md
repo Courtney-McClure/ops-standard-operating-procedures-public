@@ -1,3 +1,10 @@
+<!-- unofficial:start -->
+> [!IMPORTANT]
+> **Unofficial. This is not Courtney Rose's account, site or repository.** This home was made by a friend, Christopher
+> ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Courtney Rose. Courtney Rose has not been asked, and has not agreed to anything here.
+> The real front door is Courtney Rose's own site: **<https://myarchitectera.com/>**. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+<!-- unofficial:end -->
+
 <img src="banner/banner.svg" alt="Courtney-McClure, procedures, the public copy: a road of six numbered stops in plum, lit one at a time." width="100%">
 
 # <img src="assets/icons/scroll-text.svg" width="32" height="32" alt=""> Courtney-McClure · procedures, the public copy
@@ -7,7 +14,7 @@
 ![Changed](https://img.shields.io/badge/Changed-2026--12--23-6f1761?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
-Set up for Courtney Rose by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub). This was done before Courtney Rose was asked: one word from Courtney Rose changes it, hands it over or closes it. Nothing here speaks for Courtney Rose.
+One word from Courtney Rose changes this home, hands it over or closes it. Nothing here speaks for Courtney Rose.
 
 A **procedure** says how an approved thing is done, step by step, so a person or their helper can do it without the
 author in the room. This repository holds only the procedures an owner has chosen to show visitors, copied here by a
